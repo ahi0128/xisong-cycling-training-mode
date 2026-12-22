@@ -1,12 +1,13 @@
 # 西松高中自由車隊｜訓練模式
 
-選手公開閱讀的標準熱身參考。包含一般熱身、動態伸展、彈力帶核心啟動、車上專項熱身、分項課程與競賽準備、自我檢查表。
+- [標準熱身](warmup/) — 已發布：動態伸展、彈力帶與核心、車上熱身、競賽準備
+- [重量訓練與 VBT](strength-vbt/) — 待建置：動作技術、週期安排、速度監控與測驗
+- [場地短距離](track-sprint/) — 待建置：起跑、俯衝、最大功率與速度耐力
+- [場地中長距離](track-endurance/) — 待建置：IP、TP、Omnium、Madison 專項能力
+- [公路專項](road/) — 待建置：耐力、爬坡、計時賽、集團技巧
+- [收操與恢復](recovery/) — 待建置：緩和騎乘、活動度、恢復監測
+- [競賽補給及準備](race-prep/) — 待建置：賽前補給、裝備、檢錄與候賽
 
-- [正式閱讀網址](https://ahi0128.github.io/xisong-cycling-training-mode/)
-- [車隊工作站](https://ahi0128.github.io/xisong-cycling-workstation/)
+[正式閱讀網址](https://ahi0128.github.io/xisong-cycling-training-mode/) · [車隊工作站](https://ahi0128.github.io/xisong-cycling-workstation/)
 
-## 維護
-
-`index.html` 為唯一正式訓練參考頁，包含動作圖、樣式及互動檢查表。GitHub Pages 從 `main` 根目錄發布。工作站的「訓練模式」視窗及「獨立閱讀」指向此 Pages；原工作站內的 `training-mode/index.html` 僅作 V1.0 備用快照，不是正式內容更新位置。
-
-不包含選手個資、登入、帳本、訓練紀錄或其他私人資料。熱身強度及內容由教練按選手與課程調整。
+`index.html` 為訓練指引入口，各分類維護於各自的目錄；原標準熱身完整保留於 `warmup/index.html`。其餘分類只建立目錄，內容待教練確認。不包含選手個資、登入、帳本或訓練紀錄。
